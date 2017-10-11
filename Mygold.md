@@ -25,7 +25,7 @@ Any number of additions and subtractions can be made at the same time:
     Adding 2007.70gp
     The DM's total gold: 12007.70gp
     
-### Moving Gold To and From Shared Account
+### Moving Gold To and From the Shared Account
 
 Players can move gold in the shared account to their personal account and vice versa using the `give` and `take` flags. This is exactly the same as for the [gold](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Gold) command. 
 
