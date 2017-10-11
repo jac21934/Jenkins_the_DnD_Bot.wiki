@@ -20,7 +20,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * mygold
 ### Stuff for the DM
 * players
-* defs
+* [defs](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Defs)
 ### Misc Commands
 * notes
 * [map](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Map)
