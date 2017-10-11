@@ -25,7 +25,7 @@ Jenkins returns 3 "rolls" of a thirteen sided die (i.e. three random integers dr
     -----------------------
     Sum: 22
 
-d20's are handled somewhat specially due to their importance in the game. Whenever 
+d20's are handled somewhat specially due to their importance in the game. Whenever a d20 rolls a 20 or a 1, the result is highlighted by *CRIT* or *CRIT FAIL* respectively. Additionally, only d20's can be rolled with advantage or disadvantage, but that is covered later.
 
 ### Adding modifiers
 
