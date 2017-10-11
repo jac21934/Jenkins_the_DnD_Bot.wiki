@@ -1,7 +1,7 @@
 # The Roll Command
 The roll command handles all the dice rolling that happens in a DnD game. It can roll arbitrary dice with arbitrary modifiers, as well as intelligently roll stat or skill checks for players.
 
-## Use
+## Use:
 ### Rolling dice
 The roll command can roll arbitrary number of dice with arbitrary sides using the notation <# of dice>d<# of sides>. If you are only roling one die, you can exclude the first number and just write d<# of sides>. 
 
