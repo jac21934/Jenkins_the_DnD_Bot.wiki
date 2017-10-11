@@ -19,6 +19,7 @@ Gold can be added and subtracted from by passing the amount to the command with 
     Total gold: 13150.00gp
 
 Any number of additions and subtractions can be made at the same time:
+
 `\gold + 3000 - 1792 + 800 - .3`
 
     Adding 2007.70gp
