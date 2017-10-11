@@ -23,7 +23,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * defs
 ### Misc Commands
 * notes
-* map
+* [map](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Map)
 ## Meta Commands
 ### Commands for closing and restarting Jenkins:
 * [close](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Close)
