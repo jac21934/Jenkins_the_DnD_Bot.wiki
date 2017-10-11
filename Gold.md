@@ -11,6 +11,18 @@ The simplest way to use the gold command is with no arguments. This simply repor
 `Total gold: 10150.00gp`
 
 ### Adding and Subtracting Gold
+Gold can be added and subtracted from by passing the amount to the command with the appropriate sign in front of it.
+
+`\gold + 3000`
+
+    Adding 3000.00gp
+    Total gold: 13150.00gp
+
+Any number of additions and subtractions can be made at the same time:
+`\gold + 3000 - 1792 + 800 - .3`
+
+    Adding 2007.70gp
+    Total gold: 12157.70gp
 
 ### Dividing Amongst the Party
 
