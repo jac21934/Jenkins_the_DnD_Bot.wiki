@@ -8,14 +8,15 @@ The roll command can roll arbitrary number of dice with arbitrary sides using th
 `\roll 3d13`
 
 Will produce something similar to:
-
-`Rolling 3d13 for The DM
+`
+Rolling 3d13 for The DM
 -----------------------
 4
 10
 8
 -------
-Sum: 22`
+Sum: 22
+`
 
 Will return 3 "rolls" of a thirteen sided die (i.e. three random integers drawn from the range [1,13]).
 
