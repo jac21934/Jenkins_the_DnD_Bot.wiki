@@ -108,7 +108,7 @@ For both cases Jenkins will return the max or min respectively with all addition
 ### Skill checks
 Jenkins stores all the players stats, skills, and modifiers so rolling any skill check can be easily streamlined.
 
-To roll a skill check and have Jenkins automatically calculate all necessary modifiers, simply write `\roll <skill>`, where `skill` is the full name of the skill or any alias of it listed in aliases.json. Typically, the first three letters of the skill are used as an alias. 
+To roll a skill check and have Jenkins automatically calculate all necessary modifiers, simply write `\roll <skill>`, where `<skill>` is either the full name of the skill or any alias of it listed in aliases.json. Typically, the first three letters of the skill are used as an alias. 
 
 For example, if I wanted to roll an acrobatics check:
 
