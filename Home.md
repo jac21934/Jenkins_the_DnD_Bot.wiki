@@ -15,7 +15,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * [stats](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stats)
 * skills
 * bonuses
-### Gold
+### Dealing With Gold
 * gold
 * mygold
 ### Stuff for the DM
