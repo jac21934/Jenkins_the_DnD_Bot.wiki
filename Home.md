@@ -35,6 +35,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * resume
 * stop
 ### Misc commands:
+* aliases
 * set
 * say
 * save
