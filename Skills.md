@@ -43,7 +43,7 @@ The skills command can be invoked on its own to show the skills of the PC of who
 
 Asterisks indicate that the PC is proficient in that skill. The number in the parethesis is that PC's modifier for that skill. These are used automatically when Jenkins is asked to [roll a skill](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Roll#skill-checks).
 
-Others can view Torvold's skills by invoking skills with his name. Capitalization does not matter. Like [stats](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stats), I a PC has more than one name, only the first is required.
+Others can view Torvold's skills by invoking skills with his name. Capitalization does not matter. Like [stats](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stats), if a PC has more than one name, only the first is required.
 
 `\stats torvold`
 
