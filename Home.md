@@ -25,16 +25,16 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * notes
 * [map](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Map)
 ## Meta Commands
-### Commands for closing and restarting Jenkins:
+### Commands for closing and restarting Jenkins
 * [close](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Close)
 * [reboot](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Reboot)
 * [update](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Update)
-### Commands for audio:
+### Commands for audio
 * [play](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Play)
 * [pause](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Pause)
 * [resume](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Resume)
 * [stop](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stop)
-### Misc commands:
+### Misc commands
 * aliases
 * set
 * say
