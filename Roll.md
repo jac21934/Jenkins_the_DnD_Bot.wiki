@@ -136,4 +136,4 @@ Jenkins parses this command and looks up my modifier for acrobatics and adds it 
 
 Additionally, this is not limited to just skills. You can roll any atribute like Strength(str) or Dexterity(dex), as well as Initiative(init).
 
-If you have any bonuses to any statistic that Jenkins keeps track of, and you have recorded in in your [notes](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Notes), this will be automatically added to your modifier.
+If you have any additional bonuses to any statistic that Jenkins keeps track of, and you have recorded it in your [notes](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Notes), this will be automatically added to your modifier.
