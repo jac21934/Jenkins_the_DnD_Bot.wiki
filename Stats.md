@@ -35,7 +35,7 @@ Additionally, anyone else can see Torvold's stats by invoking the command with h
     ---------------------
     Proficiency Bonus = 3
 
-Additionally, if one of the PCs has a very long multi part name like "Ushi Zaostrenni", only the first name is needed to view their stats.
+If one of the PCs has a very long multi part name like "Ushi Zaostrenni", only the first name is needed to view their stats.
 
 `\stats ushi`
 
