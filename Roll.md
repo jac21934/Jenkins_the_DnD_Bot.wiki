@@ -77,7 +77,7 @@ Sometimes rolls in DnD are done with advantage (where you roll two dice and take
 
 To roll with advantage or disadvantage just add `adv` or `dis` to the end of a d20 roll. The full words `advantage` and `disadvantage` work as well, as will any alias defined in aliases.json.
 
-Advantage Example:
+#### Advantage Example:
 
 `\roll d20+5 adv` 
 
@@ -90,7 +90,7 @@ Advantage Example:
     Modifier: 5
     Total Sum: 19
 
-Disadvantage Example:
+#### Disadvantage Example:
 
 `\roll d20 -3 dis`
 
