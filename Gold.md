@@ -50,7 +50,7 @@ The `give` flag followed by a number will remove that much gold from the player'
     The DM has given 1000.00gp to the party.
     Total gold: 11150.00gp
 
-The `take` flag followed by a number will remove that much gold from the party account (or allow of the party account gold if the requested number exceeds the balance) and increases the player's personal account by that much.
+The `take` flag followed by a number will remove that much gold from the party account (or all of the party account gold if the requested number exceeds the balance) and increases the player's personal account by that much.
 
 `\gold take 1000`
 
