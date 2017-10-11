@@ -13,7 +13,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * [roll](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Roll)
 ### Viewing stats and skills
 * [stats](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stats)
-* skills
+* [skills](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Skills)
 * bonuses
 ### Dealing With Gold
 * gold
