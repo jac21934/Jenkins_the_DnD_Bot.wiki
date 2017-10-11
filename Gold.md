@@ -25,6 +25,18 @@ Any number of additions and subtractions can be made at the same time:
     Adding 2007.70gp
     Total gold: 12157.70gp
 
-### Dividing Amongst the Party
+### Dividing Gold Amongst the Party
+Passing the `div` flag to the gold command (or any alias of `div` in aliases.json) will cause all the shared gold to be divided evenly across the party with each player getting an equal share put in their personal account. The shared gold will the be set to zero.
+
+`\gold div`
+
+    Dividing 10150.00gp amongst the party into four parts of 2537.50gp.
+    -------------------------------------------------------------------
+    Adding 2537.50 to Fang Mu's gold.
+    Adding 2537.50 to Torvold's gold.
+    Adding 2537.50 to Trogdor the Burninator's gold.
+    Adding 2537.50 to Ushi Zaostrenni's gold.
+    ------------------------------------------------
+    Total gold: 0.00gp
 
 ### Moving Gold To and From Personal Account
