@@ -2,21 +2,21 @@ Command list:
 
 All commands need the "\\" prefix. This can be changed in config.json.
 
-The Help Command:
+### The Help Command:
 * help
 
-Commands for closing and restarting Jenkings:
+### Commands for closing and restarting Jenkings:
 * close
 * reboot
 * update
 
-Commands for audio:
+### Commands for audio:
 * play
 * pause
 * resume
 * stop
 
-Commands for actually playing DnD:
+### Commands for actually playing DnD:
 * roll
 * stats
 * skills
@@ -28,7 +28,7 @@ Commands for actually playing DnD:
 * defs
 * map
 
-Misc commands:
+### Misc commands:
 * set
 * say
 * save
