@@ -60,7 +60,27 @@ Most die rolls in DnD are rarely used on their own, and usually have many differ
     Modifier: 5
     Total Sum: 13
 
+If there are many modifiers on the same roll, I can just add them all on and Jenkins will take care of the rest:
+
+`\roll 2d15 +5 -10 +7 -3`
+
+    Rolling 2d15-1 for The DM
+    -------------------------
+    14
+    15
+    -------------
+    Sum: 29
+    Modifier: -1
+    Total Sum: 28
 ### Advantage and Disadvantage
+Sometimes rolls in DnD are done with advantage (where you roll two dice and take the highest result) or disadvantage (where you roll two dice and take the lowest). Advantage and disadvantage only apply to rolls of d20's.
+
+To roll with advantage or disadvantage just add `adv` or `dis` to the end of a d20 roll. The full words `advantage` and `disadvantage` work as well, as will any alias defined in aliases.json.
+
+Advantage Example:
+
+`\roll d20+5 adv` 
+
 
 ### Skill checks
 
