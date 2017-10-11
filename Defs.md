@@ -1,5 +1,5 @@
 # The Defs Command
-The Defs command summarizes stats that are used in combat for all PCs. This is mostly for the DM to quickly refer to.
+The Defs command summarizes some handy stats that are used in or around combat for all PCs. This is mostly for the DM to quickly refer to.
 ## Use
 The defs command takes no arguments. Invoking it produces an output like:
 
