@@ -30,7 +30,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * [reboot](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Reboot)
 * [update](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Update)
 ### Commands for audio:
-* play
+* [play](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Play)
 * pause
 * resume
 * stop
