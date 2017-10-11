@@ -11,3 +11,5 @@ The defs command takes no arguments. Invoking it produces an output like:
     Torvold                      15       2        40       14       74
     Trogdor the Burninator       14       1        30       9        60
     Ushi Zaostrenni              16       4        30       14       52
+
+Where AC is Armor Class, INIT is Initiative, SPD is Speed, PER is Perception, and HP are the Hit Points of each of your respective PCs.
