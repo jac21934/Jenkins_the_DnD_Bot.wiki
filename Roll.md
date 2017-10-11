@@ -3,7 +3,9 @@ The roll command handles all the dice rolling that happens in a DnD game. It can
 
 ## Use
 ### Rolling dice
-The roll command can roll arbitrary number of dice with arbitrary sides using the notation <# of dice>d<# of sides>. For example
+The roll command can roll arbitrary number of dice with arbitrary sides using the notation <# of dice>d<# of sides>. If you are only roling one die, you can exclude the first number and just write d<# of sides>. 
+
+For example:
 
 `\roll 3d13`
 
@@ -25,7 +27,23 @@ Jenkins returns 3 "rolls" of a thirteen sided die (i.e. three random integers dr
     -----------------------
     Sum: 22
 
-d20's are handled somewhat specially due to their importance in the game. Whenever a d20 rolls a 20 or a 1, the result is highlighted by *CRIT* or *CRIT FAIL* respectively. Additionally, only d20's can be rolled with advantage or disadvantage, but that is covered later.
+d20's are handled somewhat specially due to their importance in the game. Whenever a d20 rolls a 20 or a 1, the result is highlighted by \*Crit\* or \*Crit Fail\* respectively. Additionally, only d20's can be rolled with advantage or disadvantage, but that is covered later.
+
+`\roll d20`
+
+Crit Example:
+
+    Rolling 1d20 for The DM
+    -----------------------
+    20 *Crit*
+
+Crit Fail Example:
+
+    Rolling 1d20 for The DM
+    -----------------------
+    1 *Crit Fail*
+
+
 
 ### Adding modifiers
 
