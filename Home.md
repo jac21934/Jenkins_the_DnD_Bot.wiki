@@ -31,9 +31,9 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * [update](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Update)
 ### Commands for audio:
 * [play](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Play)
-* pause
-* resume
-* stop
+* [pause](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Pause)
+* [resume](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Resume)
+* [stop](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stop)
 ### Misc commands:
 * aliases
 * set
