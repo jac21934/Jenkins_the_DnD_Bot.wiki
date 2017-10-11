@@ -47,7 +47,20 @@ Crit Fail Example:
 
 ### Adding modifiers
 
+Most die rolls in DnD are rarely used on their own, and usually have many different modifiers added to them. Any additional modifiers that you want to put on the roll can simply be added to the invocation. For instance if I wanted to roll a 2d12's with a +5 modifier, I would write:
+
+`\roll 2d12+5`
+
+    Rolling 2d12+5 for The DM
+    -------------------------
+    7
+    1
+    -------------
+    Sum: 8
+    Modifier: 5
+    Total Sum: 13
+
+### Advantage and Disadvantage
 
 ### Skill checks
 
-### Advantage and Disadvantage
