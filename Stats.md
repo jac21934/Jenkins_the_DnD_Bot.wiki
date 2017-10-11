@@ -1,7 +1,7 @@
 # The Stats Command
 The stats command shows all the Ability and non-skill scores for a character.
 ## Use
-The stats command can be invoked on its own to show the stats of the PC of whoever calls it. If the player with the account linked to Torvold calls `\stats` on its own then Jenkins would return:
+The stats command can be invoked on its own to show the stats of the PC of whoever calls it. If the player with the account linked to Torvold calls `\stats` with no arguments, Jenkins would return Torvold's stats:
 
 `\stats`
 
