@@ -81,6 +81,29 @@ Advantage Example:
 
 `\roll d20+5 adv` 
 
+    Rolling 1d20+5 with advantage for The DM
+    ----------------------------------------
+    12
+    14
+    -------------
+    Max: 14
+    Modifier: 5
+    Total Sum: 19
+
+Disadvantage Example:
+
+`\roll d20 -3 dis`
+
+    Rolling 1d20-3 with disadvantage for The DM
+    -------------------------------------------
+    14
+    9
+    ------------
+    Min: 9
+    Modifier: -3
+    Total Sum: 6
+
+For both cases Jenkins will return the max or min respectively with all additional modifiers added to it.
 
 ### Skill checks
 
