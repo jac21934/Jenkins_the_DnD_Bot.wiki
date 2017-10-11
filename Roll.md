@@ -106,7 +106,7 @@ To roll with advantage or disadvantage just add `adv` or `dis` to the end of a d
 For both cases Jenkins will return the max or min respectively with all additional modifiers added to it.
 
 ### Skill checks
-Jenkins stores all the players stats, skills, and modifiers so rolling any skill check ca be streamlined. To roll a skill check and have Jenkins automatically calculate all necessary modifiers, simply write `\roll <skill>`, where `skill` is the full name of the skill or any alias of it listed in aliases.json. Typically, the first three letters of the skill are used as an alias. 
+Jenkins stores all the players stats, skills, and modifiers so rolling any skill check can be easily streamlined. To roll a skill check and have Jenkins automatically calculate all necessary modifiers, simply write `\roll <skill>`, where `skill` is the full name of the skill or any alias of it listed in aliases.json. Typically, the first three letters of the skill are used as an alias. 
 
 For example, if I wanted to roll an acrobatics check:
 
