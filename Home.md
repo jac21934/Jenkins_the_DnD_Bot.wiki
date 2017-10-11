@@ -10,7 +10,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 
 ## Gaming Commands
 ### Rolling Dice
-* roll
+* [roll](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Roll)
 ### Viewing stats and skills
 * stats
 * skills
