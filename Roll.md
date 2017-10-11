@@ -119,3 +119,17 @@ For example, if I wanted to roll an acrobatics check:
     Modifier: 12
     Total Sum: 31
 
+Jenkins parses this command and looks up my modifier for acrobatics and adds it to a d20 roll. Becuase I am The Dungeon Master, it is quite high. Any of the above modifiers work in conjunction with this.
+
+`\roll acr +7 adv`
+
+    Rolling 1d20+19 with advantage for The DM
+    -----------------------------------------
+    12
+    2
+    -------------
+    Max: 12
+    Modifier: 19
+    Total Sum: 31
+
+Additionally, this is not limited to just skills. You can roll any atribute like Strength(str) or Dexterity(dex), as well as Initiative(init).
