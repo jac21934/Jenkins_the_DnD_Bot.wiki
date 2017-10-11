@@ -1,6 +1,6 @@
 Jenkins_the_DnD_Bot is a helpful bot for DM's looking to use discord to play 5e DnD.
 
-All the commands are listed below.
+All the available commands for him are listed below.
 
 # Command list
 
