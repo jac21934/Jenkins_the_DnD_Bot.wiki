@@ -35,7 +35,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * [resume](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Resume)
 * [stop](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stop)
 ### Misc commands
-* aliases
+* [aliases](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Aliases)
 * set
 * say
 * save
