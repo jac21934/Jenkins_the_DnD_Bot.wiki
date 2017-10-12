@@ -26,4 +26,17 @@ You can add notes with the `add` flag followed by whatever you want to add.
     
     (3)   Yet another note.
 
-And you can remove notes with the `rm` flag, or any aliases of it in aliases.json.
+And you can remove notes with the `rm` flag, or any aliases of it in aliases.json, followed the index of the note to be reomoved. Multiple notes can be removed at once by simply listing their indices.
+
+`\notes rm 1 3`
+
+    Removing note (1) from The DM's notes.
+    Removing note (3) from The DM's notes.
+
+Using `notes` again shows:
+
+`\notes`
+
+    The DM        Notes
+    --------------------------
+    (1)   This is also a note.
