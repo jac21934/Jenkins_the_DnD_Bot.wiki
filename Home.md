@@ -14,7 +14,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 ### Viewing stats and skills
 * [stats](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stats)
 * [skills](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Skills)
-* bonuses
+* [bonuses](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Bonuses)
 ### Dealing With Gold
 * [gold](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Gold)
 * [mygold](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Mygold/)
@@ -22,7 +22,7 @@ All commands need the "\\" prefix. This can be changed in config.json.
 * [players](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Players)
 * [defs](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Defs)
 ### Misc Commands
-* notes
+* [notes](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Notes)
 * [map](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Map)
 ## Meta Commands
 ### Commands for closing and restarting Jenkins
