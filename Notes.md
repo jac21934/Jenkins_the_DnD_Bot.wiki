@@ -17,6 +17,7 @@ You can add notes with the `add` flag followed by whatever you want to add.
 
 `\notes add Yet another note.`
 
+
     The DM        Notes
     --------------------------
     (1)   This is a note.
