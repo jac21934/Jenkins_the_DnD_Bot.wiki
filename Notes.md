@@ -13,6 +13,7 @@ Using the notes command will simply show you notes (if you have any).
     
     (2)   This is also a note.
 
+### Adding Notes
 You can add notes with the `add` flag followed by whatever you want to add.
 
 `\notes add Yet another note.`
@@ -26,7 +27,8 @@ You can add notes with the `add` flag followed by whatever you want to add.
     
     (3)   Yet another note.
 
-And you can remove notes with the `rm` flag, or any aliases of it in aliases.json, followed the index of the note to be reomoved. Multiple notes can be removed at once by simply listing their indices.
+### Removing Notes
+You can remove notes with the `rm` flag, or any aliases of it in aliases.json, followed the index of the note to be reomoved. Multiple notes can be removed at once by simply listing their indices.
 
 `\notes rm 1 3`
 
