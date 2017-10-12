@@ -12,3 +12,17 @@ Using the notes command will simply show you notes (if you have any).
     (1)   This is a note.
     
     (2)   This is also a note.
+
+You can add notes with the `add` flag followed by whatever you want to add.
+
+`\notes add Yet another note.`
+
+    The DM        Notes
+    --------------------------
+    (1)   This is a note.
+    
+    (2)   This is also a note.
+    
+    (3)   Yet another note.
+
+And you can remove notes with the `rm` flag, or any aliases of it in aliases.json.
