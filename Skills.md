@@ -45,7 +45,7 @@ Asterisks indicate that the PC is proficient in that skill. The number in the pa
 
 Others can view Torvold's skills by invoking skills with his name. Capitalization does not matter. Like [stats](https://github.com/jac21934/Jenkins_the_DnD_Bot/wiki/Stats), if a PC has more than one name, only the first is required.
 
-`\stats torvold`
+`\skills torvold`
 
     Torvold                Skills
     -----------------------------
